@@ -1,0 +1,37 @@
+Windows Registry Editor Version 5.00
+
+; ============================================
+; Open CMD Here
+; ============================================
+
+[HKEY_CLASSES_ROOT\Directory\Background\shell\OpenCMD]
+@="Open CMD Here"
+"Icon"="cmd.exe"
+
+[HKEY_CLASSES_ROOT\Directory\Background\shell\OpenCMD\command]
+@="cmd.exe /s /k pushd \"%V\""
+
+[HKEY_CLASSES_ROOT\Directory\shell\OpenCMD]
+@="Open CMD Here"
+"Icon"="cmd.exe"
+
+[HKEY_CLASSES_ROOT\Directory\shell\OpenCMD\command]
+@="cmd.exe /s /k pushd \"%1\""
+
+; ============================================
+; Open with VS Code
+; ============================================
+
+[HKEY_CLASSES_ROOT\Directory\Background\shell\OpenVSCode]
+@="Open with VS Code"
+"Icon"="C:\\Users\\Furqan\\AppData\\Local\\Programs\\Microsoft VS Code\\Code.exe"
+
+[HKEY_CLASSES_ROOT\Directory\Background\shell\OpenVSCode\command]
+@="\"C:\\Users\\Furqan\\AppData\\Local\\Programs\\Microsoft VS Code\\Code.exe\" \"%V\""
+
+[HKEY_CLASSES_ROOT\Directory\shell\OpenVSCode]
+@="Open with VS Code"
+"Icon"="C:\\Users\\Furqan\\AppData\\Local\\Programs\\Microsoft VS Code\\Code.exe"
+
+[HKEY_CLASSES_ROOT\Directory\shell\OpenVSCode\command]
+@="\"C:\\Users\\Furqan\\AppData\\Local\\Programs\\Microsoft VS Code\\Code.exe\" \"%1\""
